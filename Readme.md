@@ -1,4 +1,4 @@
-Here’s a **ready-to-use `README.md`** for your Azure Function project. You can copy-paste it directly:
+
 
 ```markdown
 # Azure Function App - HTTP Trigger Example
